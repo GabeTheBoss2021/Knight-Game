@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://be2tkqqnrfd0w"]
+
+[node name="MusicManager" type="Node" unique_id=1109698762]
+
+[node name="Background" type="AudioStreamPlayer" parent="." unique_id=1326904916]
+
+[node name="BossMusic" type="AudioStreamPlayer" parent="." unique_id=996332442]
+
+[node name="Jingle" type="AudioStreamPlayer" parent="." unique_id=1139325347]

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bt884fixbcwve"]
+
+[ext_resource type="Script" uid="uid://b4ihr045gh4u2" path="res://scripts/music_manager.gd" id="1_tgte6"]
+
+[node name="MusicManager" type="Node" unique_id=1109698762]
+script = ExtResource("1_tgte6")
+
+[node name="Background" type="AudioStreamPlayer" parent="." unique_id=1326904916]
+volume_db = -15.0
+
+[node name="BossMusic" type="AudioStreamPlayer" parent="." unique_id=996332442]
+volume_db = -10.0
+
+[node name="Jingle" type="AudioStreamPlayer" parent="." unique_id=1139325347]
+volume_db = -6.0
